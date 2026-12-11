@@ -1,0 +1,15 @@
+{
+  "appId": "app.usepausa",
+  "appName": "Pausa",
+  "webDir": "www",
+  "server": {
+    "url": "https://app.usepausa.app/inicio",
+    "errorPath": "offline.html"
+  },
+  "ios": {
+    "appendUserAgent": "PausaApp",
+    "backgroundColor": "#061510",
+    "contentInset": "never",
+    "scrollEnabled": true
+  }
+}
