@@ -5,7 +5,7 @@ App de iPhone de Pausa hecha con [Capacitor](https://capacitorjs.com). Abre `htt
 Lo que cambia dentro de la app está en la web app (`extry11-tech/pausas-for-profits`, `src/lib/app-nativa.ts`):
 
 - Pago con Apple (RevenueCat) en vez de Paddle, con los precios de la App Store y «Restaurar compras».
-- Sin «Continuar con Google» (Google no deja iniciar sesión dentro de apps) ni aviso de «añadir a la pantalla de inicio».
+- «Continuar con Apple» nativo (Face ID, sin contraseña) en vez de «Continuar con Google» (Google no deja iniciar sesión dentro de apps), y sin aviso de «añadir a la pantalla de inicio».
 - Las suscripciones de Apple llegan al servidor por `/api/public/payments/apple` y dan acceso igual que las de Paddle.
 
 ## Compilar
@@ -20,7 +20,9 @@ Alta en <https://developer.apple.com/programs/enroll/> con tu Apple ID (99 $/añ
 ### 2. App en App Store Connect (Diego, 5 min)
 En <https://appstoreconnect.apple.com> → Apps → «+» → Nueva app:
 - Plataforma iOS, nombre «Pausa», idioma principal Español (España).
-- ID de paquete (Bundle ID): **`app.usepausa`** (si no sale en la lista, créalo en developer.apple.com → Identifiers).
+- ID de paquete (Bundle ID): **`app.usepausa`** (si no sale en la lista, créalo en developer.apple.com → Identifiers, con la capacidad **Sign in with Apple** marcada).
+
+**Iniciar sesión con Apple:** Supabase → Authentication → Sign In / Providers → Apple → activar y en «Client IDs» poner `app.usepausa`. Para la app de iPhone no hace falta clave secreta (la app manda el token de Apple y Supabase lo comprueba).
 - SKU: `pausa-ios`.
 
 ### 3. Suscripciones (Diego)
@@ -28,7 +30,7 @@ App Store Connect → tu app → Monetización → Suscripciones → crea un gru
 - ID de producto **`pausa_monthly`**: 1 mes.
 - ID de producto **`pausa_annual`**: 1 año.
 
-A cada una: precio, nombre visible y una oferta introductoria «Prueba gratis» de **10 días**. Firma también el acuerdo de «Apps de pago» y los datos bancarios y fiscales (Acuerdos, impuestos y banca), y únete al Small Business Program para pagar un 15% en vez de un 30%.
+A cada una: precio, nombre visible y una oferta introductoria «Prueba gratis» de **1 semana** (Apple no deja 10 días; la web también da 7). Firma también el acuerdo de «Apps de pago» y los datos bancarios y fiscales (Acuerdos, impuestos y banca), y únete al Small Business Program para pagar un 15% en vez de un 30%.
 
 ### 4. RevenueCat (gratis hasta 2.500 $/mes de ingresos)
 1. Cuenta en <https://app.revenuecat.com>, proyecto «Pausa», app de App Store con el bundle `app.usepausa` y la clave «In-App Purchase» de App Store Connect.
