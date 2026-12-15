@@ -131,9 +131,11 @@ No se recogen: ubicación, contactos, fotos, salud, historial de navegación ni 
 
 ## Capturas
 
-Tamaño: iPhone de 6,9" (1320 × 2868) o 6,7" (1290 × 2796). Pantallas, en este orden:
-1. Lo que te cuesta el delivery al año (resultado del onboarding) — texto: **"See what takeout really costs you"**
-2. Elegir tu límite del mes — **"Pick your monthly limit"**
-3. Inicio con el ahorro estimado — **"Watch your savings add up"**
-4. Registrar un pedido — **"Log an order in one tap"**
-5. Progreso mes a mes — **"See your habit change"**
+Listas en [`capturas/`](capturas/), 1290 × 2796 (iPhone 6,7"/6,9"; App Store Connect las acepta para el tamaño de 6,9"). En este orden:
+1. «See what takeout really costs you» — lo que cuesta el delivery al año.
+2. «Pick your monthly limit» — elegir el reto.
+3. «Watch your savings add up» — inicio con el ahorro estimado.
+4. «Log an order in one tap» — apuntar un pedido.
+5. «Still order. Just less.» — progreso mes a mes.
+
+Datos de ejemplo de un usuario de EE. UU.: 8 pedidos al mes de unos 37 $ (≈ 296 $/mes), reto de 5.
