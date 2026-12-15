@@ -46,6 +46,6 @@ A cada una: precio, nombre visible y una oferta introductoria «Prueba gratis» 
 3. Actions → «iOS» → Run workflow → marca «Firmar y subir a TestFlight». A los ~15 min aparece en TestFlight y la instalas en tu iPhone con la app TestFlight.
 
 ### 6. Revisión de Apple
-- Ficha de la App Store: capturas de iPhone 6,9", descripción, palabras clave, URL de privacidad (`https://app.usepausa.app/privacidad`) y de soporte.
+- Ficha de la App Store: todo el texto (nombre, subtítulo, descripción, palabras clave, privacidad, notas para el revisor) está en [`app-store/ficha.md`](app-store/ficha.md), listo para copiar. Faltan las capturas de iPhone 6,9".
 - Cuenta de prueba para el revisor (correo y contraseña) con el onboarding hecho.
 - En «Privacidad de la app»: correo (cuenta), compras y datos de uso (PostHog).
