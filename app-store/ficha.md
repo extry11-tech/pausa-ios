@@ -1,4 +1,4 @@
-# Ficha de Pausa en la App Store
+# Ficha de Saveout en la App Store
 
 Para copiar en App Store Connect. Idioma principal: **English (U.S.)**; segundo idioma: **Spanish (Mexico)** (Apple usa esa también para EE. UU. en español; si quieres España, añade Spanish (Spain) con el mismo texto).
 Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en EE. UU.: 9,99 $/mes y 29,99 $/año, 1 semana gratis.
@@ -7,7 +7,7 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 
 ## English (U.S.)
 
-**Name** (30): `Pausa: Save on Takeout`
+**Name** (30): `Saveout: Save on Takeout`
 
 **Subtitle** (30): `Order less. Save hundreds.`
 
@@ -18,13 +18,13 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 > You don't have to quit takeout. Set how many orders you want this month, log each one in a tap and watch the money you keep add up.
 
 **Description** (4000):
-> Takeout adds up fast. Pausa helps you spend less on food delivery without giving it up: you still order, just less often.
+> Takeout adds up fast. Saveout helps you spend less on food delivery without giving it up: you still order, just less often.
 >
 > HOW IT WORKS
-> • Tell Pausa how often you order and what you usually spend.
+> • Tell Saveout how often you order and what you usually spend.
 > • See what delivery really costs you per month and per year.
 > • Pick your monthly limit: for example, 4 orders instead of 12.
-> • Log each order in one tap. Pausa keeps count and shows how many you have left.
+> • Log each order in one tap. Saveout keeps count and shows how many you have left.
 >
 > WATCH YOUR SAVINGS GROW
 > • Your estimated savings this month and over a full year.
@@ -32,10 +32,10 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 > • A heads-up when you have one order left, and a recap when your 30-day challenge ends.
 >
 > NO GUILT, NO DIET
-> Pausa isn't about cutting out takeout or counting calories. It's about deciding how much you want to spend and keeping the rest.
+> Saveout isn't about cutting out takeout or counting calories. It's about deciding how much you want to spend and keeping the rest.
 >
 > SUBSCRIPTION
-> Pausa is free to try for 1 week. After the trial, Pausa costs $9.99/month or $29.99/year. Payment is charged to your Apple Account when the trial ends. Your subscription renews automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel it in Settings → your name → Subscriptions.
+> Saveout is free to try for 1 week. After the trial, Saveout costs $9.99/month or $29.99/year. Payment is charged to your Apple Account when the trial ends. Your subscription renews automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel it in Settings → your name → Subscriptions.
 >
 > Terms: https://app.usepausa.app/terminos
 > Privacy: https://app.usepausa.app/privacidad
@@ -46,7 +46,7 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 
 ## Español (México)
 
-**Nombre**: `Pausa: Ahorra en delivery`
+**Nombre**: `Saveout: Ahorra en delivery`
 
 **Subtítulo**: `Pide menos. Ahorra más.`
 
@@ -57,13 +57,13 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 > No tienes que dejar el delivery. Elige cuántos pedidos quieres hacer este mes, apúntalos con un toque y mira cuánto dinero te quedas.
 
 **Descripción**:
-> El delivery se come el sueldo sin que te des cuenta. Pausa te ayuda a gastar menos en comida a domicilio sin renunciar a ella: sigues pidiendo, solo que menos.
+> El delivery se come el sueldo sin que te des cuenta. Saveout te ayuda a gastar menos en comida a domicilio sin renunciar a ella: sigues pidiendo, solo que menos.
 >
 > CÓMO FUNCIONA
-> • Cuéntale a Pausa cuántas veces pides y cuánto sueles gastar.
+> • Cuéntale a Saveout cuántas veces pides y cuánto sueles gastar.
 > • Mira lo que te cuesta el delivery al mes y al año.
 > • Elige tu límite del mes: por ejemplo, 4 pedidos en vez de 12.
-> • Apunta cada pedido con un toque. Pausa lleva la cuenta y te dice cuántos te quedan.
+> • Apunta cada pedido con un toque. Saveout lleva la cuenta y te dice cuántos te quedan.
 >
 > MIRA CÓMO CRECE TU AHORRO
 > • Tu ahorro estimado del mes y en un año.
@@ -71,10 +71,10 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 > • Un aviso cuando te queda un pedido y un resumen al terminar tu reto de 30 días.
 >
 > SIN CULPA, SIN DIETAS
-> Pausa no va de prohibirte nada ni de contar calorías. Va de decidir cuánto quieres gastar y quedarte con el resto.
+> Saveout no va de prohibirte nada ni de contar calorías. Va de decidir cuánto quieres gastar y quedarte con el resto.
 >
 > SUSCRIPCIÓN
-> Pausa se puede probar gratis 1 semana. Después cuesta lo que indique la App Store en tu país, al mes o al año. El pago se carga en tu cuenta de Apple al terminar la prueba y se renueva automáticamente salvo que lo canceles al menos 24 horas antes del final del periodo, en Ajustes → tu nombre → Suscripciones.
+> Saveout se puede probar gratis 1 semana. Después cuesta lo que indique la App Store en tu país, al mes o al año. El pago se carga en tu cuenta de Apple al terminar la prueba y se renueva automáticamente salvo que lo canceles al menos 24 horas antes del final del periodo, en Ajustes → tu nombre → Suscripciones.
 >
 > Términos: https://app.usepausa.app/terminos
 > Privacidad: https://app.usepausa.app/privacidad
@@ -94,13 +94,14 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 | Licencia (EULA) | La estándar de Apple + enlace a https://app.usepausa.app/terminos en la descripción (ya está) |
 | Copyright | `2026 Diego Alonso Vega` (o el nombre que salga en tu cuenta de Apple Developer) |
 | Precio de la app | Gratis (con suscripciones) |
+| Icono | Bolsa de delivery con botón de pausa: [`icono-1024.png`](icono-1024.png) (ya está en la app), original editable en [`icono.svg`](icono.svg) |
 
-## Suscripciones (grupo «Pausa»)
+## Suscripciones (grupo «Saveout»)
 
 | ID de producto | Nombre visible | Duración | Precio EE. UU. | Oferta |
 |---|---|---|---|---|
-| `pausa_annual` | Pausa Yearly | 1 año | 29,99 $ | Prueba gratis 1 semana |
-| `pausa_monthly` | Pausa Monthly | 1 mes | 9,99 $ | Prueba gratis 1 semana |
+| `pausa_annual` | Saveout Yearly | 1 año | 29,99 $ | Prueba gratis 1 semana |
+| `pausa_monthly` | Saveout Monthly | 1 mes | 9,99 $ | Prueba gratis 1 semana |
 
 Ordenar la anual primero (nivel 1). Para el resto de países, dejar que Apple calcule el equivalente.
 
@@ -123,7 +124,7 @@ No se recogen: ubicación, contactos, fotos, salud, historial de navegación ni 
 **Cuenta de prueba:** se crea antes de mandar a revisión con acceso manual (como la de Diego), sin pagar. Usuario y contraseña van en el formulario, no aquí.
 
 **Notes** (en inglés):
-> Pausa helps people spend less on food delivery by setting a monthly order limit and tracking savings.
+> Saveout helps people spend less on food delivery by setting a monthly order limit and tracking savings.
 >
 > An account is required because the user's challenge, order history and progress are stored on our server and synced between the iPhone app and the web app (app.usepausa.app), and because the subscription is linked to the account. Users can sign in with Apple or with email, and can delete their account in Profile → Delete my account.
 >

@@ -1,4 +1,4 @@
-# Compila la app de iPhone de Pausa en un Mac de GitHub.
+# Compila la app de iPhone de Saveout en un Mac de GitHub.
 # - "compilar": en cada cambio, para simulador y sin firmar (comprueba que el proyecto está bien).
 # - "testflight": a mano, firma con la cuenta de Apple Developer y sube a TestFlight.
 #   Necesita: variable APPLE_TEAM_ID y secretos ASC_KEY_ID, ASC_ISSUER_ID y ASC_KEY_P8

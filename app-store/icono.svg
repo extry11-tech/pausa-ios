@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#0b2118"/>
+      <stop offset="1" stop-color="#05110c"/>
+    </radialGradient>
+    <mask id="hueco">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <circle cx="512" cy="620" r="146" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#fondo)"/>
+  <g fill="#3cf0a0" stroke="#3cf0a0" stroke-width="22" stroke-linejoin="round">
+    <!-- asas -->
+    <polygon points="373,360 373,250 427,196 427,360"/>
+    <polygon points="651,360 651,250 597,196 597,360"/>
+    <!-- bolsa -->
+    <polygon points="258,360 766,360 818,880 206,880" mask="url(#hueco)"/>
+  </g>
+  <!-- tira del asa, un tono más oscuro -->
+  <rect x="427" y="185" width="170" height="63" fill="#2bc583"/>
+  <!-- pausa -->
+  <g fill="#3cf0a0">
+    <rect x="460" y="555" width="38" height="130" rx="7"/>
+    <rect x="526" y="555" width="38" height="130" rx="7"/>
+  </g>
+</svg>

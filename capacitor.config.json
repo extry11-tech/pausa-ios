@@ -1,6 +1,6 @@
 {
   "appId": "app.usepausa",
-  "appName": "Pausa",
+  "appName": "Saveout",
   "webDir": "www",
   "server": {
     "url": "https://app.usepausa.app/inicio",

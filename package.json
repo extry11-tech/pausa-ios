@@ -1,7 +1,7 @@
 {
   "name": "pausa-ios",
   "private": true,
-  "description": "App de iPhone de Pausa: carcasa de Capacitor que carga https://app.usepausa.app",
+  "description": "App de iPhone de Saveout: carcasa de Capacitor que carga https://app.usepausa.app",
   "scripts": {
     "sync": "cap sync ios"
   },
