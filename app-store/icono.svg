@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Saveout: bolsa de delivery con botón de pausa.
+       Medidas exactas y simétricas respecto a x=512. El conjunto (asa arriba a 160, base a 844)
+       va un poco por encima del centro porque la bolsa es más ancha abajo y si no parece caída. -->
   <defs>
     <radialGradient id="fondo" cx="50%" cy="35%" r="75%">
       <stop offset="0" stop-color="#0b2118"/>
@@ -6,22 +9,24 @@
     </radialGradient>
     <mask id="hueco">
       <rect width="1024" height="1024" fill="#fff"/>
-      <circle cx="512" cy="620" r="146" fill="#000"/>
+      <circle cx="512" cy="586" r="146" fill="#000"/>
     </mask>
   </defs>
   <rect width="1024" height="1024" fill="url(#fondo)"/>
-  <g fill="#3cf0a0" stroke="#3cf0a0" stroke-width="22" stroke-linejoin="round">
-    <!-- asas -->
-    <polygon points="373,360 373,250 427,196 427,360"/>
-    <polygon points="651,360 651,250 597,196 597,360"/>
-    <!-- bolsa -->
-    <polygon points="258,360 766,360 818,880 206,880" mask="url(#hueco)"/>
+  <g stroke-width="10" stroke-linejoin="round">
+    <!-- tira del asa (un tono más oscuro): justo entre las dos asas, de la punta del chaflán hasta donde empieza -->
+    <rect x="431" y="160" width="162" height="54" fill="#2bc583" stroke="#2bc583"/>
+    <g fill="#3cf0a0" stroke="#3cf0a0">
+      <!-- asas: 54 de ancho, chaflán a 45° que acaba justo en los bordes de la tira -->
+      <polygon points="377,330 377,214 431,160 431,330"/>
+      <polygon points="647,330 647,214 593,160 593,330"/>
+      <!-- bolsa -->
+      <polygon points="262,324 762,324 814,844 210,844" mask="url(#hueco)"/>
+    </g>
   </g>
-  <!-- tira del asa, un tono más oscuro -->
-  <rect x="427" y="185" width="170" height="63" fill="#2bc583"/>
   <!-- pausa -->
   <g fill="#3cf0a0">
-    <rect x="460" y="555" width="38" height="130" rx="7"/>
-    <rect x="526" y="555" width="38" height="130" rx="7"/>
+    <rect x="460" y="521" width="38" height="130" rx="7"/>
+    <rect x="526" y="521" width="38" height="130" rx="7"/>
   </g>
 </svg>
