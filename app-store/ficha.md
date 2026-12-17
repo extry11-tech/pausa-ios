@@ -7,12 +7,12 @@ Mensaje: ahorrar en delivery pidiendo menos, **sin dejar de pedir**. Precios en 
 
 ## English (U.S.)
 
-**Name** (30): `Saveout: Save on Takeout`
+**Name** (30): `Saveout: Save on Food Delivery`
 
-**Subtitle** (30): `Order less. Save hundreds.`
+**Subtitle** (30): `Order less. Keep more.`
 
 **Keywords** (100, sin espacios tras las comas):
-`doordash,ubereats,grubhub,delivery,food,spending,money,budget,saver,tracker,habit,challenge,eat out`
+`takeout,doordash,ubereats,grubhub,spending,money,budget,saver,tracker,habit,challenge,eat out`
 
 **Promotional text** (170, se puede cambiar sin revisión):
 > You don't have to quit takeout. Set how many orders you want this month, log each one in a tap and watch the money you keep add up.
@@ -133,7 +133,7 @@ No se recogen: ubicación, contactos, fotos, salud, historial de navegación ni 
 ## Capturas
 
 Listas en [`capturas/`](capturas/), 1290 × 2796 (iPhone 6,7"/6,9"; App Store Connect las acepta para el tamaño de 6,9"). En este orden:
-1. «See what takeout really costs you» — lo que cuesta el delivery al año.
+1. «See what delivery really costs you» — lo que cuesta el delivery al año.
 2. «Pick your monthly limit» — elegir el reto.
 3. «Watch your savings add up» — inicio con el ahorro estimado.
 4. «Log an order in one tap» — apuntar un pedido.
